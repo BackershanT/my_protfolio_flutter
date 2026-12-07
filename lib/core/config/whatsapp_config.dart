@@ -3,7 +3,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 class WhatsAppConfig {
   static String get phoneNumber {
-    final raw = dotenv.env['WHATSAPP_NUMBER'] ?? '9745638628';
+    final raw = dotenv.env['WHATSAPP_NUMBER'] ?? '+919745638628';
     return raw.replaceAll(RegExp(r'[^0-9]'), '');
   }
 
